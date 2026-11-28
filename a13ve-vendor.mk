@@ -1733,6 +1733,14 @@ PRODUCT_COPY_FILES += \
     out/target/product/a13ve/system/lib64/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk.so \
     out/target/product/a13ve/system/lib64/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower.so
 
+PRODUCT_COPY_FILES += \
+    vendor/samsung/a13ve/proprietary/vendor/bin/hw/nxp.android.hardware.nfc@1.2-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/nxp.android.hardware.nfc@1.2-service \
+    vendor/samsung/a13ve/proprietary/vendor/etc/init/nxp.android.hardware.nfc@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nxp.android.hardware.nfc@1.2-service.rc \
+    vendor/samsung/a13ve/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
+    vendor/samsung/a13ve/proprietary/vendor/etc/nfc/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/etc/nfc/libnfc-nxp_RF.conf \
+    vendor/samsung/a13ve/proprietary/vendor/firmware/nfc/libpn557_fw.so:$(TARGET_COPY_OUT_VENDOR)/firmware/nfc/libpn557_fw.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/nfc_nci_nxpsn.so:$(TARGET_COPY_OUT_VENDOR)/lib/nfc_nci_nxpsn.so
+
 PRODUCT_PACKAGES += \
     imsservice \
     mediatek-common \
@@ -1742,6 +1750,7 @@ PRODUCT_PACKAGES += \
     hyper-default-sec.xml \
     lights-default-sec.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
+    nxp.android.hardware.nfc@1.2-service.xml \
     vendor.samsung.hardware.snap-default.xml \
     vendor.samsung.hardware.thermal@1.0-manifest.xml \
     vendor.samsung.hardware.biometrics.fingerprint@3.0-service.xml
