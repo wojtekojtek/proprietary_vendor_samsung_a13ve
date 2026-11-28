@@ -1521,7 +1521,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/hw/vendor.mediatek.hardware.camera.isphal@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vendor.mediatek.hardware.camera.isphal@1.0-impl.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/imx355_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/imx355_mipi_raw_IdxMgr.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/imx355_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/imx355_mipi_raw_tuning.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/ld-android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/ld-android.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/lib3a.ae.core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.ae.core.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/lib3a.ae.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.ae.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/lib3a.af.core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.af.core.so \
@@ -1537,8 +1536,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/lib3a.n3d3a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib3a.n3d3a.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libabfadp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libabfadp.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaedv.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libandroid_runtime_lazy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libandroid_runtime_lazy.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libapexsupport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libapexsupport.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libaudio_aidl_conversion_common_cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudio_aidl_conversion_common_cpp.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libaudioclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioclient.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libaudiomanager.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiomanager.so \
@@ -1585,7 +1582,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libcam.pdtblgen.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.pdtblgen.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libcam.utils.sensorprovider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.utils.sensorprovider.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libcam.vhdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.vhdr.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libcgrouprc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcgrouprc.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libcodec2_aidl_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_aidl_client.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libcodec2_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_client.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libcodec2_hidl_client@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl_client@1.0.so \
@@ -1593,7 +1589,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libcodec2_hidl_client@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl_client@1.2.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libdatasource.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdatasource.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libeffecthal.base.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffecthal.base.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libEGL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libEGL.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libexif.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexif.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libexpat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexpat.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libfeature_3dnr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_3dnr.so \
@@ -1604,10 +1599,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libfeature_lmv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_lmv.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libfeature_rss.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature_rss.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libfeature.stereo.provider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature.stereo.provider.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libGLESv1_CM.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libGLESv1_CM.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libGLESv2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libGLESv2.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libgraphicsenv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgraphicsenv.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libgui.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgui.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libgz_uree.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgz_uree.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libheichal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libheichal.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libhidlallocatorutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlallocatorutils.so \
@@ -1618,7 +1610,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libjpeg-alpha-oal_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg-alpha-oal_vendor.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libjpeg-alpha_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg-alpha_vendor.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libJpgEncPipe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libJpgEncPipe.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblog.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/liblpcnr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblpcnr.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libmedia_codeclist.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmedia_codeclist.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libmediadrmmetrics_lite.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmediadrmmetrics_lite.so \
@@ -1691,7 +1682,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libmtkisp_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkisp_metadata.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libnativebridge_lazy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnativebridge_lazy.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libnativeloader_lazy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnativeloader_lazy.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libnativewindow.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnativewindow.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libnblog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnblog.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram_sec.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libnvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram.so \
@@ -1702,7 +1692,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libprotobuf-cpp-lite.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-lite.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libseccam_util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libseccam_util.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libsecril-client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsecril-client.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libselinux.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libselinux.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libsensorndkbridge.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsensorndkbridge.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libsfplugin_ccodec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsfplugin_ccodec.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libSonyIMX230PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX230PdafLibrary.so \
@@ -1723,9 +1712,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libstagefright_xmlparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_xmlparser.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libstereoinfoaccessor_vsdof.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstereoinfoaccessor_vsdof.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/libSurfaceFlingerProp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSurfaceFlingerProp.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libsync.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsync.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libvndksupport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvndksupport.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib64/libvulkan.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvulkan.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/mediametricsservice-aidl-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediametricsservice-aidl-cpp.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/packagemanager_aidl-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/packagemanager_aidl-cpp.so \
     vendor/samsung/a13ve/proprietary/vendor/lib64/s5kgw3_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/s5kgw3_mipi_raw_IdxMgr.so \
@@ -1743,7 +1729,7 @@ PRODUCT_COPY_FILES += \
 
 
 PRODUCT_COPY_FILES += \
-    out/target/product/a13ve/system/lib/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vndk.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vndk.so \
     out/target/product/a13ve/system/lib64/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk.so \
     out/target/product/a13ve/system/lib64/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower.so
 
@@ -1771,3 +1757,31 @@ PRODUCT_PACKAGES += \
     libmtk_drvb_libmtk_drvb_symlink64 \
     libnir_neon_driver_libnir_neon_driver_symlink64 \
     libpq_prot_libpq_prot_symlink64
+
+PRODUCT_COPY_FILES += \
+    vendor/samsung/a13ve/proprietary/vendor/bin/hw/vendor.samsung.hardware.camera.provider@4.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.samsung.hardware.camera.provider@4.0-service \
+    vendor/samsung/a13ve/proprietary/vendor/etc/init/vendor.samsung.hardware.camera.provider@4.0-service_mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.camera.provider@4.0-service_mtk.rc \
+    vendor/samsung/a13ve/proprietary/vendor/etc/sysconfig/vendor-apex-allowlist.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/vendor-apex-allowlist.xml \
+    vendor/samsung/a13ve/proprietary/vendor/apex/com.samsung.android.camera.unihal.signed.apex:$(TARGET_COPY_OUT_VENDOR)/apex/com.samsung.android.camera.unihal.signed.apex \
+    vendor/samsung/a13ve/proprietary/vendor/lib/unihal_main@2.15.so:$(TARGET_COPY_OUT_VENDOR)/lib/unihal_main@2.15.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/unihal_cutils@2.15.so:$(TARGET_COPY_OUT_VENDOR)/lib/unihal_cutils@2.15.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/s5kjn1_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5kjn1_mipi_raw_IdxMgr.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/s5kjn1_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5kjn1_mipi_raw_tuning.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/s5k4hayxf_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5k4hayxf_mipi_raw_IdxMgr.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/s5k4hayxf_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/s5k4hayxf_mipi_raw_tuning.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/gc5035u_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib/gc5035u_mipi_raw_IdxMgr.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/gc5035u_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/gc5035u_mipi_raw_tuning.so \
+    vendor/samsung/a13ve/proprietary/vendor/bin/libccu_s5kjn1_mipi_raw.dm:$(TARGET_COPY_OUT_VENDOR)/bin/libccu_s5kjn1_mipi_raw.dm \
+    vendor/samsung/a13ve/proprietary/vendor/bin/libccu_s5kjn1_mipi_raw.pm:$(TARGET_COPY_OUT_VENDOR)/bin/libccu_s5kjn1_mipi_raw.pm \
+    vendor/samsung/a13ve/proprietary/vendor/lib/libexif.so:$(TARGET_COPY_OUT_VENDOR)/lib/libexif.so
+
+PRODUCT_COPY_FILES += \
+    vendor/samsung/a13ve/proprietary/vendor/lib/libui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libui.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/libpng.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpng.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/android.hardware.graphics.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common-V4-ndk.so \
+    out/target/product/a13ve/system/lib/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbinder.so \
+    out/target/product/a13ve/system/lib/libhidlbase.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidlbase.so \
+    vendor/samsung/a13ve/proprietary/vendor/lib/libutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutils.so
+
+PRODUCT_COPY_FILES += \
+    vendor/samsung/a13ve/proprietary/vendor/lib/libstagefright_softomx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_softomx.so
