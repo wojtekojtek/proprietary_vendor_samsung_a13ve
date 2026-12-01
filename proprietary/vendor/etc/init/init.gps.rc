@@ -28,7 +28,6 @@ service agpsd /vendor/bin/mtk_agpsd
     socket agpsd2 stream 660 gps inet
     socket agpsd3 stream 660 gps inet
     user gps
-    disabled
     group gps radio inet sdcard_r sdcard_rw misc system
 
 on property:dev.gnss.silentlogging=ON
