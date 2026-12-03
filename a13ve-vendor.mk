@@ -1745,7 +1745,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib/nfc_nci_nxpsn.so:$(TARGET_COPY_OUT_VENDOR)/lib/nfc_nci_nxpsn.so
 
 PRODUCT_PACKAGES += \
-    imsservice \
     mediatek-common \
     mediatek-framework \
     mediatek-ims-base \
