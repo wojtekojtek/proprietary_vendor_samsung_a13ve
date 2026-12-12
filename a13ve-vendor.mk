@@ -1835,7 +1835,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/lib/android.hardware.graphics.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common-V4-ndk.so \
     out/target/product/a13ve/system/lib/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbinder.so \
     out/target/product/a13ve/system/lib/libhidlbase.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidlbase.so \
-    vendor/samsung/a13ve/proprietary/vendor/lib/libutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutils.so
 
 # 32-bit soft OMX plugin matching stock libui
 PRODUCT_COPY_FILES += \
