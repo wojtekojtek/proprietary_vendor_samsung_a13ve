@@ -1829,7 +1829,6 @@ PRODUCT_COPY_FILES += \
 
 # 32-bit camera namespace dependencies (libutils: stock A13 with RefBase assert bypassed)
 PRODUCT_COPY_FILES += \
-    vendor/samsung/a13ve/proprietary/vendor/lib/libui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libui.so \
     vendor/samsung/a13ve/proprietary/vendor/lib/libpng.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpng.so \
     vendor/samsung/a13ve/proprietary/vendor/lib/android.hardware.graphics.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common-V4-ndk.so \
     out/target/product/a13ve/system/lib/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbinder.so \
