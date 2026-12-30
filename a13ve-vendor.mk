@@ -1037,6 +1037,20 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/s9_tee/tui/resolution_common/ID00000100:$(TARGET_COPY_OUT_VENDOR)/s9_tee/tui/resolution_common/ID00000100
 
 PRODUCT_COPY_FILES += \
+   vendor/samsung/a13ve/proprietary/vendor/bin/hw/android.hardware.security.keymint-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.security.keymint-service.samsung \
+   vendor/samsung/a13ve/proprietary/vendor/lib/libskeymint10device.so:$(TARGET_COPY_OUT_VENDOR)/lib/libskeymint10device.so \
+   vendor/samsung/a13ve/proprietary/vendor/lib/libskeymint_cli.so:$(TARGET_COPY_OUT_VENDOR)/lib/libskeymint_cli.so \
+   vendor/samsung/a13ve/proprietary/vendor/lib/vendor.samsung.hardware.keymint-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.samsung.hardware.keymint-V1-ndk_platform.so \
+   vendor/samsung/a13ve/proprietary/vendor/etc/init/android.hardware.security.keymint-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.samsung.rc \
+   vendor/samsung/a13ve/proprietary/vendor/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.security.fkeymaster-service.rc \
+   vendor/samsung/a13ve/proprietary/vendor/lib/libkeymint.so:$(TARGET_COPY_OUT_VENDOR)/lib/libkeymint.so \
+   vendor/samsung/a13ve/proprietary/vendor/lib/lib_android_keymaster_keymint_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib_android_keymaster_keymint_utils.so \
+   vendor/samsung/a13ve/proprietary/vendor/lib/libcppbor_external.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcppbor_external.so \
+   vendor/samsung/a13ve/proprietary/vendor/lib/libkeymaster_portable-v34.so:$(TARGET_COPY_OUT_VENDOR)/lib/libkeymaster_portable-v34.so \
+   vendor/samsung/a13ve/proprietary/vendor/lib/libpuresoftkeymasterdevice-v34.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpuresoftkeymasterdevice-v34.so \
+   vendor/samsung/a13ve/proprietary/vendor/lib/libcppcose_rkp-v34.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcppcose_rkp-v34.so
+
+PRODUCT_COPY_FILES += \
     vendor/samsung/a13ve/proprietary/vendor/bin/vendor.samsung.hardware.security.fkeymaster-service:$(TARGET_COPY_OUT_VENDOR)/bin/vendor.samsung.hardware.security.fkeymaster-service \
     vendor/samsung/a13ve/proprietary/vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.graphics.allocator@4.0-impl.so \
     vendor/samsung/a13ve/proprietary/vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.graphics.mapper@4.0-impl.so \
