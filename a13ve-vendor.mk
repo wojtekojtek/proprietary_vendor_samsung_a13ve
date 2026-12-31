@@ -6,31 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/samsung/a13ve
 
 PRODUCT_COPY_FILES += \
-    vendor/samsung/a13ve/proprietary/system/bin/lpm:$(TARGET_COPY_OUT_SYSTEM)/bin/lpm \
-    vendor/samsung/a13ve/proprietary/system/etc/init/init.sec-charger.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/init.sec-charger.rc \
-    vendor/samsung/a13ve/proprietary/system/lib/libmaet.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libmaet.so \
-    vendor/samsung/a13ve/proprietary/system_ext/lib/libshowlogo.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib/libshowlogo.so \
-    vendor/samsung/a13ve/proprietary/system/lib/libsxqk_skia.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libsxqk_skia.so \
-    vendor/samsung/a13ve/proprietary/system/media/battery_error.spi:$(TARGET_COPY_OUT_SYSTEM)/media/battery_error.spi \
-    vendor/samsung/a13ve/proprietary/system/media/battery_lightning.spi:$(TARGET_COPY_OUT_SYSTEM)/media/battery_lightning.spi \
-    vendor/samsung/a13ve/proprietary/system/media/battery_lightning_fast.spi:$(TARGET_COPY_OUT_SYSTEM)/media/battery_lightning_fast.spi \
-    vendor/samsung/a13ve/proprietary/system/media/battery_low.spi:$(TARGET_COPY_OUT_SYSTEM)/media/battery_low.spi \
-    vendor/samsung/a13ve/proprietary/system/media/battery_temperature_error.spi:$(TARGET_COPY_OUT_SYSTEM)/media/battery_temperature_error.spi \
-    vendor/samsung/a13ve/proprietary/system/media/battery_temperature_limit.spi:$(TARGET_COPY_OUT_SYSTEM)/media/battery_temperature_limit.spi \
-    vendor/samsung/a13ve/proprietary/system/media/battery_water_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/battery_water_usb.spi \
-    vendor/samsung/a13ve/proprietary/system/media/charging_vi_100.spi:$(TARGET_COPY_OUT_SYSTEM)/media/charging_vi_100.spi \
-    vendor/samsung/a13ve/proprietary/system/media/charging_vi_level1.spi:$(TARGET_COPY_OUT_SYSTEM)/media/charging_vi_level1.spi \
-    vendor/samsung/a13ve/proprietary/system/media/charging_vi_level2.spi:$(TARGET_COPY_OUT_SYSTEM)/media/charging_vi_level2.spi \
-    vendor/samsung/a13ve/proprietary/system/media/charging_vi_level3.spi:$(TARGET_COPY_OUT_SYSTEM)/media/charging_vi_level3.spi \
-    vendor/samsung/a13ve/proprietary/system/media/charging_vi_level4.spi:$(TARGET_COPY_OUT_SYSTEM)/media/charging_vi_level4.spi \
-    vendor/samsung/a13ve/proprietary/system/media/dock_error_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/dock_error_usb.spi \
-    vendor/samsung/a13ve/proprietary/system/media/incomplete_connect.spi:$(TARGET_COPY_OUT_SYSTEM)/media/incomplete_connect.spi \
-    vendor/samsung/a13ve/proprietary/system/media/lcd_density.txt:$(TARGET_COPY_OUT_SYSTEM)/media/lcd_density.txt \
-    vendor/samsung/a13ve/proprietary/system/media/percentage.spi:$(TARGET_COPY_OUT_SYSTEM)/media/percentage.spi \
-    vendor/samsung/a13ve/proprietary/system/media/safety_timer_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/safety_timer_usb.spi \
-    vendor/samsung/a13ve/proprietary/system/media/slow_charging_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/slow_charging_usb.spi \
-    vendor/samsung/a13ve/proprietary/system/media/temperature_limit_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/temperature_limit_usb.spi \
-    vendor/samsung/a13ve/proprietary/system/media/water_protection_usb.spi:$(TARGET_COPY_OUT_SYSTEM)/media/water_protection_usb.spi \
     vendor/samsung/a13ve/proprietary/system_ext/lib/vendor.mediatek.hardware.mtkradioex@3.0.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib/vendor.mediatek.hardware.mtkradioex@3.0.so \
     vendor/samsung/a13ve/proprietary/system_ext/lib/vendor.mediatek.hardware.mtkradioex@3.0.so:$(TARGET_COPY_OUT_SYSTEM_EXT)/lib64/vendor.mediatek.hardware.mtkradioex@3.0.so \
     vendor/samsung/a13ve/proprietary/vendor/bin/audiocmdservice_atci:$(TARGET_COPY_OUT_VENDOR)/bin/audiocmdservice_atci \
